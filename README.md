@@ -1,4 +1,4 @@
-# MNIST GAN (Concise Overview)
+# MNIST GAN 
 
 Minimal GAN that learns to generate MNIST digits using lightweight MLPs.
 
